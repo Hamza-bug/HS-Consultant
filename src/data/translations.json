@@ -1,0 +1,16 @@
+{
+  "en": {
+    "topbar": "The largest privately owned clinical research site network in the country, since 2006",
+    "nav": { "capabilities":"Capabilities", "locations":"Locations", "health":"Health Information", "trials":"Trials", "investigators":"Investigators", "providers":"Providers", "about":"About", "careers":"Careers", "contact":"Contact" },
+    "cta": { "join":"Join a Trial", "business":"Contact Business Development", "find":"Find a trial near you", "locations":"Browse all locations" },
+    "footer": { "privacy":"Privacy Policy", "accessibility":"Accessibility Statement" },
+    "cookie": { "heading":"We use cookies.", "essential":"Essential only", "accept":"Accept all", "privacy":"Read our privacy policy" }
+  },
+  "es": {
+    "topbar": "La red privada de centros de investigación clínica más grande del país, desde 2006",
+    "nav": { "capabilities":"Capacidades", "locations":"Ubicaciones", "health":"Información de salud", "trials":"Estudios", "investigators":"Investigadores", "providers":"Proveedores", "about":"Nosotros", "careers":"Carreras", "contact":"Contacto" },
+    "cta": { "join":"Unirse a un estudio", "business":"Contactar desarrollo comercial", "find":"Encuentre un estudio cerca", "locations":"Ver todas las ubicaciones" },
+    "footer": { "privacy":"Política de privacidad", "accessibility":"Declaración de accesibilidad" },
+    "cookie": { "heading":"Usamos cookies.", "essential":"Solo esenciales", "accept":"Aceptar todas", "privacy":"Leer nuestra política de privacidad" }
+  }
+}

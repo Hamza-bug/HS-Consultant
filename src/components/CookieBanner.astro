@@ -1,0 +1,20 @@
+---
+import translations from '../data/translations.json';
+---
+<aside id="cookie-banner" role="dialog" aria-labelledby="cookie-title" aria-describedby="cookie-description" class="fixed bottom-4 left-4 right-4 z-50 hidden rounded-lg bg-white p-4 shadow-[0_16px_50px_rgba(19,69,99,.18)] md:left-auto md:right-5 md:w-[480px] md:p-5">
+  <button id="close-cookies" type="button" aria-label="Close cookie preferences and use essential cookies only" class="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full text-xl text-slate-500 hover:bg-slate-100 focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-[#134563]">×</button>
+  <h2 id="cookie-title" class="pr-10 text-lg font-bold text-[#134563]">We use cookies.</h2>
+  <p id="cookie-description" class="mt-2 pr-3 text-sm leading-6 text-slate-600">We use essential cookies for site functionality and optional analytics cookies to understand how visitors use the site. You can change your preferences at any time. <a id="cookie-policy-link" class="font-bold text-[#134563] underline" href="/privacy-policy/">Read our privacy policy</a></p>
+  <div class="mt-5 flex flex-col gap-3 sm:flex-row"><button id="reject-cookies" type="button" class="rounded-[50px] border border-[#134563] px-5 py-3 text-sm font-bold text-[#134563]">Essential only</button><button id="accept-cookies" type="button" class="rounded-[50px] bg-[#134563] px-5 py-3 text-sm font-bold text-white">Accept all</button></div>
+</aside>
+<script define:vars={{translations}}>
+  const lang=localStorage.getItem('dm-language')||'en',t=translations[lang].cookie;
+  document.getElementById('cookie-title').textContent=t.heading;
+  document.getElementById('reject-cookies').textContent=t.essential;
+  document.getElementById('accept-cookies').textContent=t.accept;
+  document.getElementById('cookie-policy-link').textContent=t.privacy;
+  const banner=document.getElementById('cookie-banner');
+  if(!localStorage.getItem('dm-cookie-consent')) banner?.classList.remove('hidden');
+  function choose(value){localStorage.setItem('dm-cookie-consent',value);banner?.classList.add('hidden')}
+  document.getElementById('reject-cookies')?.addEventListener('click',()=>choose('rejected'));document.getElementById('close-cookies')?.addEventListener('click',()=>choose('rejected'));document.getElementById('accept-cookies')?.addEventListener('click',()=>choose('accepted'));
+</script>

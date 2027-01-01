@@ -1,0 +1,9 @@
+---
+import translations from '../data/translations.json';
+---
+<footer class="bg-[#0d3550] text-white"><div class="container py-14 grid md:grid-cols-4 gap-10"><div><div class="font-bold text-xl mb-4">DM CLINICAL RESEARCH</div><p class="text-sm text-slate-200">Advancing medicine through accountable, nationally integrated clinical research.</p></div><div><h2 class="font-bold mb-3">Contact</h2><p class="text-sm text-slate-200">7908 N. Sam Houston Pkwy W, Suite 200<br/>Houston, TX 77064</p><p class="text-sm mt-3"><a href="tel:+12815170550">(281) 517-0550</a><br/><a href="mailto:busdev@dmclinical.com">busdev@dmclinical.com</a></p></div><div><h2 class="font-bold mb-3">Explore</h2><div class="flex flex-col text-sm gap-2"><a href="/locations/">Locations</a><a id="footer-trials" href="/trials/">Find a Trial</a><a href="/careers/">Careers</a></div></div><div><h2 class="font-bold mb-3">Follow</h2><div class="flex gap-3 text-sm"><a href="#" aria-label="LinkedIn">LinkedIn</a><a href="#" aria-label="Facebook">Facebook</a><a href="#" aria-label="Instagram">Instagram</a><a href="#" aria-label="Twitter">Twitter</a></div></div></div><div class="border-t border-white/15"><div class="container py-5 flex flex-wrap justify-between gap-4 text-xs text-slate-300"><span>© 2027 DM Clinical Research</span><div class="flex gap-5"><a data-i18n="footer-privacy" href="/privacy-policy/">Privacy Policy</a><a data-i18n="footer-accessibility" href="/accessibility/">Accessibility Statement</a></div></div></div></footer>
+<script define:vars={{translations}}>
+  const lang=localStorage.getItem('dm-language')||'en',t=translations[lang];
+  const privacy=document.querySelector('[data-i18n="footer-privacy"]'),access=document.querySelector('[data-i18n="footer-accessibility"]'),trials=document.getElementById('footer-trials');
+  if(privacy)privacy.textContent=t.footer.privacy;if(access)access.textContent=t.footer.accessibility;if(trials)trials.textContent=t.cta.find;
+</script>

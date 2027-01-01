@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import FAQAccordion from '../components/FAQAccordion.astro';
+const faqs=[
+ {question:'What is a clinical trial?',answer:'A clinical trial is a research study that evaluates whether a new treatment, approach, or preventive option is safe and effective. Participants follow a protocol approved by a research team and reviewed by an Institutional Review Board.'},
+ {question:'Why participate in a clinical trial?',answer:'People participate to access new options, help advance medical knowledge, or receive additional monitoring. Participation may be meaningful, but it does not guarantee a benefit or cure.'},
+ {question:'What is informed consent?',answer:'Informed consent is a process that explains a study\'s purpose, procedures, risks, benefits, alternatives, and your rights. You may ask questions and take time before deciding. Consent is ongoing throughout the study.'},
+ {question:'Will my privacy be protected?',answer:'Study teams use HIPAA-aligned safeguards and privacy controls to protect health information. The consent form explains what information is collected, how it is used, and with whom it may be shared.'},
+ {question:'Do I need insurance to participate?',answer:'Most research studies provide the investigational product and study-required care at no cost. Insurance rules vary by study, so ask the study team to explain coverage and any personal expenses.'},
+ {question:'What is a placebo?',answer:'A placebo looks like the study treatment but does not contain the active investigational ingredient. Not every study uses a placebo, and the consent form explains comparison groups and randomization.'},
+ {question:'Can I leave a trial at any time?',answer:'Yes. Participation is voluntary, and you can stop at any time for any reason. Your study team can explain how to end participation and what follow-up may be available.'},
+ {question:'How do I find a trial near me?',answer:'Search by condition and location on our Trials page or call our enrollment team. A screening conversation can explain whether an option may match your health history.'},
+ {question:'What are the risks of participating?',answer:'Risks depend on the study and treatment. They may include side effects, discomfort, or time commitments. The consent form and study team provide detailed information before enrollment.'},
+ {question:'Will I be compensated for my time?',answer:'Many studies offer compensation for study visits and travel. Amounts and schedules vary by protocol and should be explained before you consent.'}
+];
+---
+<BaseLayout title="Clinical Trial FAQs | DM Clinical Research" description="Plain-language answers to common clinical trial questions."><section class="bg-[#134563] text-white"><div class="container max-w-[800px] py-14"><h1 class="text-4xl font-bold md:text-[52px]">Clinical Trial FAQs</h1></div></section><section class="bg-[#f8f5f0] py-16"><div class="container max-w-[900px]"><FAQAccordion items={faqs}/></div></section></BaseLayout>

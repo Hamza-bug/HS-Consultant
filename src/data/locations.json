@@ -1,0 +1,382 @@
+[
+  {
+    "name": "Houston",
+    "slug": "houston-tx",
+    "city": "Houston",
+    "state": "Texas",
+    "stateAbbr": "TX",
+    "address": "7908 N. Sam Houston Pkwy W, Suite 200, Houston, TX 77064",
+    "phone": "(281) 517-0550",
+    "description": "DM's Houston research center combines deep community relationships with integrated startup, recruitment, and quality operations.",
+    "therapeuticAreas": [
+      "Metabolic",
+      "Cardiovascular",
+      "CNS & Mental Health",
+      "Vaccines"
+    ],
+    "activeTrials": [
+      "asthma",
+      "obesity",
+      "type-2-diabetes",
+      "mental-health",
+      "heart-disease"
+    ],
+    "enrollmentCount": 1240,
+    "investigators": [
+      {
+        "name": "Aisha Reynolds, MD",
+        "role": "Principal Investigator",
+        "specialty": "Internal Medicine"
+      },
+      {
+        "name": "Michael Chen, MD",
+        "role": "Sub-Investigator",
+        "specialty": "Cardiology"
+      },
+      {
+        "name": "Laura Martinez, MD",
+        "role": "Sub-Investigator",
+        "specialty": "Metabolic Health"
+      }
+    ],
+    "capacity": {
+      "enrollment": "Up to 40 patients/month",
+      "examRooms": "6 dedicated research exam rooms",
+      "staff": "12 research coordinators and staff"
+    },
+    "performance": {
+      "target": "95% of studies met or exceeded target",
+      "retention": "92% retention rate",
+      "studies": "120+ studies completed since opening"
+    }
+  },
+  {
+    "name": "Tomball",
+    "slug": "tomball-tx",
+    "city": "Tomball",
+    "state": "Texas",
+    "stateAbbr": "TX",
+    "address": "14079 FM 2920, Tomball, TX 77377",
+    "phone": "(281) 555-0104",
+    "description": "The Tomball site provides accessible clinical research services for patients across northwest Houston and surrounding communities.",
+    "therapeuticAreas": [
+      "Metabolic",
+      "Cardiovascular",
+      "Vaccines",
+      "Women's Health"
+    ],
+    "activeTrials": [
+      "obesity",
+      "heart-disease"
+    ],
+    "enrollmentCount": 790
+  },
+  {
+    "name": "San Antonio",
+    "slug": "san-antonio-tx",
+    "city": "San Antonio",
+    "state": "Texas",
+    "stateAbbr": "TX",
+    "address": "300 E Houston St, San Antonio, TX 78205",
+    "phone": "(210) 555-0110",
+    "description": "San Antonio investigators deliver patient-centered research with bilingual enrollment support and standardized DM operations.",
+    "therapeuticAreas": [
+      "Rheumatology",
+      "Gastroenterology",
+      "CNS & Mental Health",
+      "Metabolic"
+    ],
+    "activeTrials": [
+      "mental-health",
+      "rheumatoid-arthritis",
+      "crohns-disease"
+    ],
+    "enrollmentCount": 870
+  },
+  {
+    "name": "Dallas / Irving",
+    "slug": "dallas-irving-tx",
+    "city": "Dallas / Irving",
+    "state": "Texas",
+    "stateAbbr": "TX",
+    "address": "500 W Las Colinas Blvd, Irving, TX 75039",
+    "phone": "(214) 555-0138",
+    "description": "Serving Dallas and Irving, this location offers coordinated screening, enrollment, and follow-up across multiple therapeutic areas.",
+    "therapeuticAreas": [
+      "Cardiovascular",
+      "CNS & Mental Health",
+      "Neurology",
+      "Metabolic"
+    ],
+    "activeTrials": [
+      "obesity",
+      "migraine",
+      "heart-disease"
+    ],
+    "enrollmentCount": 1110
+  },
+  {
+    "name": "Phoenix",
+    "slug": "phoenix-az",
+    "city": "Phoenix",
+    "state": "Arizona",
+    "stateAbbr": "AZ",
+    "address": "2500 N Central Ave, Phoenix, AZ 85004",
+    "phone": "(602) 555-0141",
+    "description": "Our Phoenix team supports high-quality research participation through responsive local recruitment and culturally inclusive care.",
+    "therapeuticAreas": [
+      "Metabolic",
+      "Respiratory",
+      "Dermatology",
+      "Vaccines"
+    ],
+    "activeTrials": [
+      "asthma",
+      "obesity",
+      "type-2-diabetes",
+      "copd"
+    ],
+    "enrollmentCount": 980
+  },
+  {
+    "name": "Chicago",
+    "slug": "chicago-il",
+    "city": "Chicago",
+    "state": "Illinois",
+    "stateAbbr": "IL",
+    "address": "200 W Monroe St, Chicago, IL 60606",
+    "phone": "(312) 555-0172",
+    "description": "The Chicago research center combines experienced investigators with a broad therapeutic and patient recruitment network.",
+    "therapeuticAreas": [
+      "Oncology",
+      "Rheumatology",
+      "Gastroenterology",
+      "Neurology"
+    ],
+    "activeTrials": [
+      "type-2-diabetes",
+      "migraine",
+      "rheumatoid-arthritis",
+      "celiac-disease",
+      "crohns-disease"
+    ],
+    "enrollmentCount": 760
+  },
+  {
+    "name": "Detroit",
+    "slug": "detroit-mi",
+    "city": "Detroit",
+    "state": "Michigan",
+    "stateAbbr": "MI",
+    "address": "100 Renaissance Center, Detroit, MI 48243",
+    "phone": "(313) 555-0184",
+    "description": "Detroit's integrated site team connects community healthcare relationships with disciplined clinical trial operations.",
+    "therapeuticAreas": [
+      "Metabolic",
+      "Women's Health",
+      "Vaccines",
+      "CNS & Mental Health"
+    ],
+    "activeTrials": [
+      "type-2-diabetes",
+      "mental-health"
+    ],
+    "enrollmentCount": 820
+  },
+  {
+    "name": "Philadelphia",
+    "slug": "philadelphia-pa",
+    "city": "Philadelphia",
+    "state": "Pennsylvania",
+    "stateAbbr": "PA",
+    "address": "1500 Market St, Philadelphia, PA 19102",
+    "phone": "(215) 555-0191",
+    "description": "The Philadelphia site delivers focused respiratory, neurologic, and infectious disease study support across the region.",
+    "therapeuticAreas": [
+      "Neurology",
+      "Respiratory",
+      "Infectious Disease",
+      "Vaccines"
+    ],
+    "activeTrials": [
+      "copd",
+      "celiac-disease"
+    ],
+    "enrollmentCount": 690
+  },
+  {
+    "name": "Brooklyn",
+    "slug": "brooklyn-ny",
+    "city": "Brooklyn",
+    "state": "New York",
+    "stateAbbr": "NY",
+    "address": "1 MetroTech Center, Brooklyn, NY 11201",
+    "phone": "(718) 555-0125",
+    "description": "Brooklyn's research community offers accessible study participation and experienced cardiovascular and ophthalmology operations.",
+    "therapeuticAreas": [
+      "Cardiovascular",
+      "Ophthalmology",
+      "Vaccines",
+      "CNS & Mental Health"
+    ],
+    "activeTrials": [
+      "mental-health",
+      "heart-disease",
+      "crohns-disease"
+    ],
+    "enrollmentCount": 930
+  },
+  {
+    "name": "Miami",
+    "slug": "miami-fl",
+    "city": "Miami",
+    "state": "Florida",
+    "stateAbbr": "FL",
+    "address": "1101 Brickell Ave, Miami, FL 33131",
+    "phone": "(305) 555-0166",
+    "description": "Miami combines a diverse patient community with bilingual recruitment and a broad range of therapeutic expertise.",
+    "therapeuticAreas": [
+      "Dermatology",
+      "Metabolic",
+      "Infectious Disease",
+      "Rheumatology"
+    ],
+    "activeTrials": [
+      "asthma",
+      "obesity",
+      "rheumatoid-arthritis"
+    ],
+    "enrollmentCount": 1050
+  },
+  {
+    "name": "Seattle",
+    "slug": "seattle-wa",
+    "city": "Seattle",
+    "state": "Washington",
+    "stateAbbr": "WA",
+    "address": "1201 2nd Ave, Seattle, WA 98101",
+    "phone": "(206) 555-0157",
+    "description": "Seattle's site team serves a wide regional population with oncology, respiratory, neurologic, and vaccine study capabilities.",
+    "therapeuticAreas": [
+      "Oncology",
+      "Neurology",
+      "Respiratory",
+      "Infectious Disease"
+    ],
+    "activeTrials": [
+      "asthma",
+      "copd",
+      "migraine",
+      "celiac-disease"
+    ],
+    "enrollmentCount": 640
+  },
+  {
+    "name": "Albuquerque",
+    "slug": "albuquerque-nm",
+    "city": "Albuquerque",
+    "state": "New Mexico",
+    "stateAbbr": "NM",
+    "address": "500 4th St NW, Albuquerque, NM 87102",
+    "phone": "(505) 555-0188",
+    "description": "Albuquerque provides community-connected research access across respiratory, dermatology, metabolic, and women's health studies.",
+    "therapeuticAreas": [
+      "Respiratory",
+      "Dermatology",
+      "Women's Health",
+      "Metabolic"
+    ],
+    "activeTrials": [
+      "copd"
+    ],
+    "enrollmentCount": 560
+  },
+  {
+    "name": "Atlanta",
+    "slug": "atlanta-ga",
+    "city": "Atlanta",
+    "state": "Georgia",
+    "stateAbbr": "GA",
+    "address": "100 Peachtree St NW, Atlanta, GA 30303",
+    "phone": "(404) 555-0122",
+    "description": "The Atlanta site expands southeastern patient access with standardized recruitment and experienced clinical operations.",
+    "therapeuticAreas": [
+      "Cardiovascular",
+      "Metabolic",
+      "Dermatology",
+      "Vaccines"
+    ],
+    "activeTrials": [
+      "obesity",
+      "heart-disease",
+      "asthma"
+    ],
+    "enrollmentCount": 710
+  },
+  {
+    "name": "Charlotte",
+    "slug": "charlotte-nc",
+    "city": "Charlotte",
+    "state": "North Carolina",
+    "stateAbbr": "NC",
+    "address": "201 N Tryon St, Charlotte, NC 28202",
+    "phone": "(704) 555-0168",
+    "description": "Charlotte offers integrated research participation for patients across the Carolinas, supported by one DM operating model.",
+    "therapeuticAreas": [
+      "Metabolic",
+      "Respiratory",
+      "Neurology",
+      "Oncology"
+    ],
+    "activeTrials": [
+      "type-2-diabetes",
+      "copd",
+      "migraine"
+    ],
+    "enrollmentCount": 620
+  },
+  {
+    "name": "Columbus",
+    "slug": "columbus-oh",
+    "city": "Columbus",
+    "state": "Ohio",
+    "stateAbbr": "OH",
+    "address": "40 S High St, Columbus, OH 43215",
+    "phone": "(614) 555-0193",
+    "description": "Columbus investigators conduct research with local patient access, regulatory support, and nationally aligned quality systems.",
+    "therapeuticAreas": [
+      "Cardiovascular",
+      "Metabolic",
+      "CNS & Mental Health",
+      "Rheumatology"
+    ],
+    "activeTrials": [
+      "mental-health",
+      "heart-disease",
+      "rheumatoid-arthritis"
+    ],
+    "enrollmentCount": 590
+  },
+  {
+    "name": "Los Angeles",
+    "slug": "los-angeles-ca",
+    "city": "Los Angeles",
+    "state": "California",
+    "stateAbbr": "CA",
+    "address": "101 W 5th St, Los Angeles, CA 90013",
+    "phone": "(213) 555-0177",
+    "description": "The Los Angeles research center connects diverse communities to investigational therapies through bilingual, accessible enrollment.",
+    "therapeuticAreas": [
+      "Dermatology",
+      "Oncology",
+      "Metabolic",
+      "Infectious Disease"
+    ],
+    "activeTrials": [
+      "asthma",
+      "obesity",
+      "celiac-disease"
+    ],
+    "enrollmentCount": 845
+  }
+]

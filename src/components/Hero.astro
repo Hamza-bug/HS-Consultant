@@ -1,0 +1,28 @@
+---
+const {
+  title = 'Built to enroll. Engineered to scale.',
+  subtitle = "America's leading privately owned clinical research site network. 30+ integrated research sites. One operating model. Predictable enrollment, faster startup, and high-quality trial execution from Phase I–IV.",
+  primaryHref = '#capabilities',
+  primaryText = 'Explore our capabilities',
+  secondaryHref = '/contact/#contactform',
+  secondaryText = 'Contact Business Development'
+} = Astro.props;
+---
+<section class="relative min-h-[85vh] overflow-hidden bg-[linear-gradient(135deg,#134563_0%,#1e5a7a_100%)] text-white">
+  <video class="absolute inset-0 h-full w-full object-cover opacity-35" autoplay muted loop playsinline poster="/assets/hero-poster.webp" aria-hidden="true">
+    <source src="/assets/hero.webm" type="video/webm" />
+    <source src="/assets/hero.mp4" type="video/mp4" />
+  </video>
+  <div class="absolute inset-0 bg-[linear-gradient(90deg,rgba(19,69,99,.96)_0%,rgba(19,69,99,.82)_55%,rgba(19,69,99,.35)_100%)]"></div>
+
+  <div class="container relative z-10 flex min-h-[85vh] items-center py-20">
+    <div class="max-w-3xl">
+      <h1 class="text-[42px] font-bold leading-[1.08] tracking-tight sm:text-5xl md:text-[58px]">{title}</h1>
+      {subtitle && <p class="mt-6 max-w-2xl text-base leading-7 text-slate-100 sm:text-lg md:text-xl md:leading-8">{subtitle}</p>}
+      <div class="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center">
+        <a class="btn bg-[#ffd9c7] px-7 py-4 text-sm text-[#134563] focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-[#ffd9c7]" href={primaryHref}>{primaryText}</a>
+        {secondaryText && <a class="btn border border-white px-7 py-4 text-sm text-white hover:bg-white hover:text-[#134563] focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-white" href={secondaryHref}>{secondaryText}</a>}
+      </div>
+    </div>
+  </div>
+</section>

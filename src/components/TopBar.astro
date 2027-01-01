@@ -1,0 +1,13 @@
+---
+import translations from '../data/translations.json';
+---
+<div class="bg-[#0d3550] text-white text-[12px]"><div class="container h-9 flex items-center justify-between"><p id="topbar-text" class="hidden sm:block">The largest privately owned clinical research site network in the country, since 2006</p><div class="ml-auto flex items-center gap-2" aria-label="Language selection"><button id="lang-en" type="button" class="font-bold text-white">EN</button><span aria-hidden="true">|</span><button id="lang-es" type="button" class="text-slate-300">ES</button></div></div></div>
+<script define:vars={{translations}}>
+  const lang=localStorage.getItem('dm-language')||'en';
+  document.documentElement.lang=lang;
+  document.getElementById('topbar-text').textContent=translations[lang].topbar;
+  const en=document.getElementById('lang-en'),es=document.getElementById('lang-es');
+  function setActive(){en.className=lang==='en'?'font-bold text-white':'text-slate-300';es.className=lang==='es'?'font-bold text-white':'text-slate-300'}setActive();
+  en?.addEventListener('click',()=>{localStorage.setItem('dm-language','en');location.reload()});
+  es?.addEventListener('click',()=>{localStorage.setItem('dm-language','es');location.reload()});
+</script>

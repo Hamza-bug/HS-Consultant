@@ -1,0 +1,84 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const rows=[
+	['46%','Faster startup','Reduction in time from contract execution to site activation, DM network average versus the sponsor-reported industry benchmark.','Comparison benchmark and baseline year'],
+	['27','Days to site launch','Median calendar days from final protocol receipt to site green-light across sites activated in 2025.','Whether the clock starts at protocol receipt or contract execution'],
+	['24hr','To first patient after greenlight','Time from site green-light to first patient screened.','Confirmed 1 Sep: first patient enrolled within 24 hours of site activation.'],
+	['93%','Patient retention','Randomized patients completing the protocol-defined final visit, across studies closing out in 2025.','Whether screen failures and early terminations are excluded'],
+	['120%','Enrollment targets prescreened','Prescreened candidates as a percentage of the contracted enrollment target, network aggregate.','Whether this is per-study median or network total'],
+	['50%','Diverse enrollment','Enrolled participants from populations under-represented in clinical research, network aggregate for 2025.','The exact demographic categories counted'],
+	['9.3hr','EDC data delivery','Median elapsed time from patient visit to data entered in the sponsor\'s EDC.','Whether the clock is business hours or calendar hours'],
+	['30+','Integrated research sites','Research sites operating under the DM operating model and SOP framework.','Confirmed: 31 dedicated sites, published as 30+. Aligned across every page.']
+];
+const sections=[['Network metrics','We report network metrics on an aggregate basis and document changes in site count, scope, and operating footprint. Results are reviewed quarterly by Quality.'],['Enrollment','Enrollment performance reflects contracted targets, prescreening activity, randomization, and final protocol completion. Study outcomes may vary by therapeutic area and protocol.'],['Startup','Startup metrics measure the calendar elapsed from final protocol receipt or contract award through activation and first screening. Sponsor-, IRB-, and site-dependent steps are identified in the methodology.'],['Diversity','Diverse enrollment is calculated from self-reported participant demographics and compared with relevant catchment-area benchmarks. Exact categories are reported consistently across study closeouts.'],['Data delivery','EDC delivery is measured from patient visit completion to successful sponsor EDC entry. We distinguish calendar elapsed time from business-hour performance where required.'],['Quality & compliance','Quality metrics are supported by SOP adherence, audit results, training records, and issue resolution. Regulatory and inspection history is maintained across all active sites.'],['Case studies','Case studies provide protocol-specific context for network metrics. Each summary identifies therapeutic area, operational timeline, and enrollment result.']];
+---
+<BaseLayout title="Performance Metrics & Methodology | DM Clinical Research" description="DM Clinical Research performance figures and methodology.">
+	<section class="bg-[#134563] text-white">
+		<div class="container max-w-[800px] py-14">
+			<h1 class="text-4xl font-bold md:text-[52px]">Performance Metrics & Methodology</h1>
+			<p class="mt-5 text-xl font-bold text-[#ffd9c7]">How we define, measure, and report the numbers on this website.</p>
+			<p class="mt-5 leading-8 text-slate-100">We publish metrics because sponsors deserve forecastable enrollment. This page documents the working definition, data source, and open interpretation question for each metric.</p>
+		</div>
+	</section>
+	<section class="bg-[#f8f5f0] py-16">
+		<div class="container overflow-x-auto">
+			<table class="w-full min-w-[1000px] rounded-lg border border-slate-200 bg-white text-sm">
+				<thead class="bg-[#cfe0ec]">
+					<tr>
+						<th class="p-4 text-left text-[#134563]">Figure</th>
+						<th class="p-4 text-left text-[#134563]">Claim</th>
+						<th class="p-4 text-left text-[#134563]">Working definition</th>
+						<th class="p-4 text-left text-[#134563]">Open question for DM</th>
+					</tr>
+				</thead>
+				<tbody>
+					{rows.map(row=>
+						<tr class="border-t border-slate-200">
+							{row.map((cell,index)=>
+								<td class="p-4 align-top leading-6 text-slate-700">
+									<strong class:list={[index===0&&'text-xl text-[#134563]']}>{cell}</strong>
+								</td>
+							)}
+						</tr>
+					)}
+				</tbody>
+			</table>
+		</div>
+	</section>
+	<section class="bg-white py-16">
+		<div class="container">
+			<h2 class="text-3xl font-bold text-[#134563]">Methodology</h2>
+			<div class="mt-8 grid gap-5 md:grid-cols-2">
+				{sections.map(([title,description])=>
+					<article id={title.toLowerCase().replace(/[^a-z]+/g,'-')} class="rounded-lg border border-slate-200 p-6">
+						<h3 class="text-xl font-bold text-[#134563]">{title}</h3>
+						<p class="mt-3 text-sm leading-7 text-slate-600">{description}</p>
+					</article>
+				)}
+			</div>
+		</div>
+	</section>
+	<section class="bg-[#cfe0ec] py-16">
+		<div class="container">
+			<h2 class="text-3xl font-bold text-[#134563]">Case studies</h2>
+			<div class="mt-8 grid gap-5 md:grid-cols-2">
+				<article class="rounded-lg bg-white p-7">
+					<span class="text-xs font-bold text-[#134563]">Metabolic</span>
+					<h3 class="mt-3 text-xl font-bold text-[#134563]">Obesity study exceeds prescreen target</h3>
+					<p class="mt-3 text-sm leading-7 text-slate-600">A multi-site obesity protocol reached 125% of its prescreening target and randomized ahead of the sponsor milestone.</p>
+				</article>
+				<article class="rounded-lg bg-white p-7">
+					<span class="text-xs font-bold text-[#134563]">Respiratory</span>
+					<h3 class="mt-3 text-xl font-bold text-[#134563]">Asthma network activates ahead of schedule</h3>
+					<p class="mt-3 text-sm leading-7 text-slate-600">Pre-identified patient pipelines supported first patient screening within 24 hours of site activation and 95% target attainment.</p>
+				</article>
+			</div>
+		</div>
+	</section>
+	<section class="bg-[#ffd9c7] py-14">
+		<div class="container flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
+			<h2 class="text-3xl font-bold text-[#134563]">Want the full methodology?</h2>
+			<a class="rounded-[50px] bg-[#134563] px-7 py-4 text-sm font-bold text-white" href="/contact/#contactform">Contact Business Development</a>
+		</div>
+	</section>
+</BaseLayout>
